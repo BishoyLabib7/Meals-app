@@ -18,6 +18,11 @@
   -webkit-text-fill-color: transparent;
 }
 
+.error {
+  color: #ff8a05;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
 .main {
   width: 90%;
   max-width: 75rem;
